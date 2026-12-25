@@ -18,13 +18,21 @@
 
 Whiskey is an independent open-source project for real-time enhancement of the video output of physical consoles. It is not an emulator, mod, streaming service, or a Rockstar Games product.
 
-**Development snapshot: 0.1.0-dev.** This is the first MVP source drop, not a released or hardware-certified Windows executable. The portable core has been compiled and tested on Linux; the Windows Media Foundation and Direct3D 12 path requires the Windows build and hardware smoke tests described below.
+**Development snapshot: 0.1.0-dev.** The first MVP builds on Windows x64 and Linux (portable core). The Windows application has run in synthetic test mode on the Microsoft Basic Render Driver. Physical HDMI capture, RTX hardware and GTA VI optimization remain unverified.
+
+[Download the Windows x64 development build (GitHub Actions artifact)](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions/runs/51849737134/artifacts/17872408951) · [Verified build logs](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions/runs/51849737134) · [Validation report](docs/BUILD_VALIDATION.md)
+
+*GitHub sign-in may be needed for artifact download. CI artifacts expire; this is a development build, not a production release.*
 
 ## Interface preview
 
-![MVP interface layout; schematic, not runtime screenshot](docs/images/launcher-layout.svg)
+| After — spatial processing enabled | Before — processing bypassed |
+|:---:|:---:|
+| ![Running Whiskey DX12 application: After](docs/images/whiskey-after.png) | ![Running Whiskey DX12 application: Before](docs/images/whiskey-before.png) |
 
-*Illustration of the current MVP controls; not a screenshot of a running app. Actual Windows test-mode screenshots are captured by [the UI smoke script](tools/capture-ui.ps1) and published as the `Whiskey-UI-screenshots` artifact in successful compatible [CI runs](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions). No GTA VI footage is included.*
+*Actual application screenshots from [Windows CI run #1](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions/runs/51849737134), cropped to the visible application window only. Synthetic source, Microsoft Basic Render Driver. These are separate moments of a moving test sequence, not a controlled identical-frame quality comparison; no console, GTA VI footage or NVIDIA hardware test is implied.*
+
+[Original UI screenshot artifact](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions/runs/51849737134/artifacts/17872872692) · [Capture script](tools/capture-ui.ps1) · [Illustrated layout](docs/images/launcher-layout.svg)
 
 ## Pipeline
 

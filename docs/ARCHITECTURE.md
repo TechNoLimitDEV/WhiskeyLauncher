@@ -26,7 +26,7 @@ Keep original/synthetic/repeated identity, source time and generation metadata t
 
 ## Milestones
 
-1. **MVP source snapshot:** actual MF capture, BGRA upload, DX12 draw, test source, basic UI, CPU heuristic cadence. Compile and smoke test on Windows; physical capture at 1080p60; record benchmark.
+1. **MVP source snapshot:** actual MF capture, BGRA upload, DX12 draw, test source, basic UI, CPU heuristic cadence. Windows CI and synthetic UI smoke test passed; physical capture at 1080p60 and hardware benchmarks remain.
 2. **Graphics enhancement:** explicit color metadata and HDR, pluggable spatial backends (NIS/FSR1 license review), RTX Video support probe, GPU upload optimization, editable presets and benchmark UI. Add GPU-resident shared textures as a separately validated path.
 3. **Independent FG:** cadence and cut fixtures, NVOFA backend and NvFRUC experiment; confidence-aware optical flow, 2x then 3x/4x arbitrary-time interpolator, HUD masks and pacing. Benchmark 30/40/60 distinct inputs. No generated-FPS claims until verified.
 4. **DLSS experiment:** controlled 3D sandbox with genuine depth/vectors; evaluate reconstructed buffers, explicit SDK opt-in and license review. No patched proprietary restrictions.

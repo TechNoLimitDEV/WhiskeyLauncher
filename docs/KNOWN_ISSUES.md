@@ -1,6 +1,6 @@
 # Known issues and verification status
 
-- Build host was Linux with GCC 14.2.0, no Visual Studio, Windows SDK or CMake executable. The portable core was compiled and tests run via g++; Windows sources were reviewed, **not compiled or executed**. CI workflow is provided but has not been run on GitHub.
+- Windows x64 MSVC Release and Linux portable core builds passed in [GitHub Actions run #1](https://github.com/TechNoLimitDEV/WhiskeyLauncher/actions/runs/51849737134). Real test-mode UI ran on Microsoft Basic Render Driver. No physical capture/RTX performance verification has occurred.
 - Capture format is driver-default native mode converted to SDR RGB32. No native mode picker, native P010/HDR, audio, zero-copy, DirectShow or vendor SDK backend yet. Driver conversion can fail; capture retries and reports status.
 - Reader sample wait is bounded to one second; driver activation/shutdown can still block. Device index may change across reconnect.
 - A capture stall holds last visible image with disconnection status in title. Fullscreen hides that title; prominent in-image status and overlay are future work.
