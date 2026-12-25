@@ -1,0 +1,5 @@
+# Third-party notices
+
+No third-party source, proprietary SDK, model weights, game assets or binaries are bundled in this snapshot. Source code is original Whiskey code under MIT; the Windows build uses operating-system and Windows SDK APIs (Win32, Media Foundation, DXGI, D3D12, D3DCompiler) subject to Microsoft's separate terms; their binaries are not included. GitHub Actions workflow references checkout/upload-artifact actions from GitHub.
+
+Optional research candidates, not dependencies: Streamline wrapper (MIT, proprietary SDK plugins separately licensed), NVIDIA RTX SDK (proprietary SDK terms), NIS (MIT), Optical Flow SDK (NVIDIA terms), standalone FSR1 (MIT), DirectML/ONNX Runtime (verify specific package; ORT MIT), RIFE (MIT for identified code/weights; verify exact assets), TensorRT (Apache-2.0 OSS portion, runtime separate), Depth Anything V2 (model-dependent/license-specific), ReShade (BSD-3-Clause and file-specific), OptiScaler/VODKA (GPL-3.0). MFG-Unlocker notices exclude third-party-derived components from its MIT grant. Lossless Scaling is proprietary. See docs/RESEARCH.md for URLs and license gates.

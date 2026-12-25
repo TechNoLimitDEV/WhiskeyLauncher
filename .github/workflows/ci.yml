@@ -1,0 +1,34 @@
+name: Build and test
+permissions:
+  contents: read
+on: [push, pull_request]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -A x64
+      - run: cmake --build build --config Release --parallel
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Whiskey-Windows-x64
+          path: build/Release/Whiskey.exe
+      - name: Capture actual test-mode interface (if interactive)
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/capture-ui.ps1 -Executable ./build/Release/Whiskey.exe -OutputDirectory artifacts/screenshots
+      - name: Upload real UI screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Whiskey-UI-screenshots
+          path: artifacts/screenshots
+          if-no-files-found: warn
+  linux-core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --parallel
+      - run: ctest --test-dir build --output-on-failure

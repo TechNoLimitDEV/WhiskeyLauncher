@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><rect width="48" height="48" fill="#494c34"/><rect width="24" height="24" fill="#63664e"/><rect x="24" y="24" width="24" height="24" fill="#63664e"/></pattern>
+  </defs>
+  <rect width="1120" height="680" rx="24" fill="#14171d"/>
+  <text x="42" y="43" fill="#ffc47d" font-family="Arial" font-size="17" font-weight="bold" letter-spacing="2">WHISKEY   /   MVP INTERFACE LAYOUT</text>
+  <text x="1078" y="43" fill="#b9b9b9" font-family="Arial" font-size="14" text-anchor="end">ILLUSTRATION — NOT A RUNTIME SCREENSHOT</text>
+  <rect x="40" y="75" width="1040" height="530" rx="9" fill="#18191a" stroke="#52565b" stroke-width="2"/>
+  <rect x="42" y="77" width="1036" height="38" rx="8" fill="#e9e9e9"/>
+  <text x="55" y="101" font-family="Segoe UI,Arial" font-size="15" fill="#252525">Whiskey | Synthetic test 30 unique / 60 signal | Rockstar Original+ | GPU timing</text>
+  <text x="1050" y="101" font-family="Arial" font-size="15" fill="#222" text-anchor="end">—   □   ×</text>
+  <rect x="42" y="115" width="1036" height="29" fill="#f3f3f3"/>
+  <g font-family="Segoe UI,Arial" font-size="15" fill="#222">
+    <text x="55" y="134">Profiles</text><text x="139" y="134">Before/After (F2)</text><text x="300" y="134">Fullscreen (F11)</text><text x="453" y="134">Exit</text>
+  </g>
+  <rect x="43" y="145" width="1034" height="457" fill="#08090a"/>
+  <rect x="153" y="145" width="814" height="457" fill="url(#grid)"/>
+  <rect x="453" y="270" width="165" height="222" fill="#da782d"/>
+  <g fill="#f3f3f3"><rect x="171" y="544" width="20" height="20"/><rect x="211" y="544" width="20" height="20"/><rect x="191" y="564" width="20" height="20"/></g>
+  <text x="560" y="645" font-family="Arial" font-size="17" fill="#bfc2c8" text-anchor="middle">Synthetic test pattern · profile selector · comparison toggle · borderless output</text>
+</svg>

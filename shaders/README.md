@@ -1,0 +1,1 @@
+MVP HLSL fullscreen triangle and post-processing shader are embedded in `src/renderer/dx12/dx12_renderer.cpp` for standalone execution without sidecar assets. DXC/SM6 compute shaders will be added when the render graph is implemented.
